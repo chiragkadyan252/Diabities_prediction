@@ -31,8 +31,8 @@ interface = gr.Interface(
         gr.Number(label="Age (Years)")
     ],
     outputs=gr.Text(label="Assessment Result"),
-    title="Diabetes Prediction System",
-    description="Project by Chirag Kadyan /n Enter the medical metrics to predict diabetes risk using a Decision Tree Machine Learning model."
+   description="""Developed by: Chirag Kadyan
+   Enter the medical metrics to predict diabetes risk using a Decision Tree Machine Learning model."""
 )
 # ------------------------------------------
 
